@@ -1,0 +1,42 @@
+
+*Pictures*
+!http://webpage.pace.edu/kg72318n/Image/bhushan.png(Bhushan Navgire)!
+!http://webpage.pace.edu/kg72318n/Image/gowthami.png(Gowthami Mittameeda)!
+!http://webpage.pace.edu/kg72318n/Image/kim.png(Kimaya Gado)!
+!http://webpage.pace.edu/kg72318n/Image/kritin.png(Kritin Kondru)!
+!http://webpage.pace.edu/kg72318n/Image/romit.png(Romit  Zunjarrao)!<pre><code></code></pre>
+
+**Team Members**:
+ 
+
+#   ** Romit Zunjarrao ** - cc63541n@pace.edu- Leader, Developer, Tester
+#     **Bhushan Navgire**  - bn98772n@pace.edu-   Manager, Developer, Tester
+#     **Gowthami Mittameeda**- gm61357n@pace.edu-  Developer, Tester
+#     **Kritin Kondru **    - kk32504n@pace.edu - Product Owner, Developer, Tester
+#     ** Kimaya Gado**  -kg72318n@pace.edu-  Developer, Tester
+
+*Pictures*
+!http://webpage.pace.edu/kg72318n/Image/bhushan.png(Bhushan Navgire)!
+!http://webpage.pace.edu/kg72318n/Image/gowthami.png(Gowthami Mittameeda)!
+!http://webpage.pace.edu/kg72318n/Image/kim.png(Kimaya Gado)!
+!http://webpage.pace.edu/kg72318n/Image/kritin.png(Kritin Kondru)!
+!http://webpage.pace.edu/kg72318n/Image/romit.png(Romit  Zunjarrao)!
+
+
+
+
+
+
+
+*Application Description:*
+* Think about all the core processes needed to run a company: finance, HR, manufacturing, supply chain, services, procurement, and others.
+* At its most basic level, ERP integrates these processes into a single system. But new ERP systems are anything but basic.
+* They provide intelligence, visibility, analytics, and efficiency across every aspect of a business. 
+Using the latest technologies, ERP systems facilitate the flow of real-time information across departments and ecosystems, so businesses can make data-driven decisions and manage performance – live
+
+
+*Idea Proposal*
+
+*Calendar*
+
+*Product Backlog*
