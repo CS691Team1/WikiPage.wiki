@@ -1,12 +1,11 @@
 
 *Pictures*
-!http://webpage.pace.edu/kg72318n/Image/bhushan.png(Bhushan Navgire)!
-!http://webpage.pace.edu/kg72318n/Image/gowthami.png(Gowthami Mittameeda)!
-!http://webpage.pace.edu/kg72318n/Image/kim.png(Kimaya Gado)!
-!http://webpage.pace.edu/kg72318n/Image/kritin.png(Kritin Kondru)!
-!http://webpage.pace.edu/kg72318n/Image/romit.png(Romit  Zunjarrao)!<pre><code></code></pre>
 
-**Team Members**:
+!http://webpage.pace.edu/kg72318n/Image/bhushan.png(Bhushan Navgire)!
+!http://webpage.pace.edu/kg72318n/Image/gowthami.png(Gowthami )!
+!http://webpage.pace.edu/kg72318n/Image/kim.jpeg(Kimaya Gado)!
+!http://webpage.pace.edu/kg72318n/Image/kritin.jpeg(Kritin)!
+!http://webpage.pace.edu/kg72318n/Image/romit.png(Romit)!
  
 
 #   ** Romit Zunjarrao ** - cc63541n@pace.edu- Leader, Developer, Tester
@@ -14,17 +13,6 @@
 #     **Gowthami Mittameeda**- gm61357n@pace.edu-  Developer, Tester
 #     **Kritin Kondru **    - kk32504n@pace.edu - Product Owner, Developer, Tester
 #     ** Kimaya Gado**  -kg72318n@pace.edu-  Developer, Tester
-
-*Pictures*
-!http://webpage.pace.edu/kg72318n/Image/bhushan.png(Bhushan Navgire)!
-!http://webpage.pace.edu/kg72318n/Image/gowthami.png(Gowthami Mittameeda)!
-!http://webpage.pace.edu/kg72318n/Image/kim.png(Kimaya Gado)!
-!http://webpage.pace.edu/kg72318n/Image/kritin.png(Kritin Kondru)!
-!http://webpage.pace.edu/kg72318n/Image/romit.png(Romit  Zunjarrao)!
-
-
-
-
 
 
 
