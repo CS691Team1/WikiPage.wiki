@@ -6,6 +6,7 @@
 !http://webpage.pace.edu/kg72318n/Image/kim.jpeg(Kimaya Gado)!
 !http://webpage.pace.edu/kg72318n/Image/kritin.jpeg(Kritin)!
 !http://webpage.pace.edu/kg72318n/Image/romit.png(Romit)!
+!http://webpage.pace.edu/kg72318n/Image/kim.jpeg(Kimaya Gado)!
  
 
 #   ** Romit Zunjarrao ** - cc63541n@pace.edu- Leader, Developer, Tester
