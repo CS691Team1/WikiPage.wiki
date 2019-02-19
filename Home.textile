@@ -6,15 +6,20 @@
 #     **Kritin Kondru**    - kk32504n@pace.edu - Product Owner, Developer, Tester
 #     **Kimaya Gado**  -  kg72318n@pace.edu-  Developer, Tester
 
-
-
 *Application Description:*
 * Think about all the core processes needed to run a company: finance, HR, manufacturing, supply chain, services, procurement, and others.
 * At its most basic level, ERP integrates these processes into a single system. But new ERP systems are anything but basic.
 * They provide intelligence, visibility, analytics, and efficiency across every aspect of a business. 
-Using the latest technologies, ERP systems facilitate the flow of real-time information across departments and ecosystems, so businesses can make data-driven decisions and manage performance – live
+* Using the latest technologies, ERP systems facilitate the flow of real-time information across departments and ecosystems, so businesses can make data-driven decisions and manage performance – live
 
 *Calendar*
+* **Product Idea & Research Phase:     October 1st –October  7th**                                                 
+ 	This phase will take around a week. Here we will discuss along with other team members what should be the aim of our project and what all modules we will be requiring in order to develop the product.
+ * **Requirements, Analysis and Development Phase:  October 8th- November 15th** 
+	R&D will require a lot of trial and error, so this will consume around 1 – 1 1/2 months to develop a prototype of our project will be developed and based on the developed model we can make required changes ,add or delete some content and also take a review of the overall model.
+ * **Testing Phase:   November 15th- November 30th**
+	Testing is one of the most vital phases of our product development , here we do rigorous testing and overcome the bugs and issues that will be encountered. During this phase all types of functional testing like unit testing, integration testing, system testing, acceptance testing are done as well as non-functional testing (performance, usability, reliability,) are also done. So this will require at least two weeks.
+* **Deployment & Presentation:     December 17th** 
+         This is the final stage of our project where the final deliverable product is going to be deployed .
 
 *Product Backlog*
-C:\Users\Kritin\Desktop\WhatsApp Image 2019-02-16 at 8.30.52 AM.jpeg(Kritin kondru)!
