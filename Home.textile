@@ -35,12 +35,12 @@
 ***
 
 * Deliverable 1 
-
+"sprint 2":https://docs.google.com/presentation/d/1BPYixZUwT9BzWHh0-EGNucnu7VQjRwaQtMt2gur8pII/present?token=AC4w5VjeG3IQlmm5g0I3xZUXb5pqKp5E9w%3A1554675725514&includes_info_params=1&eisi=CPiQ8bKCv-ECFVRiNwodOP8CKA#slide=id.p1
 
 * Deliverable 2 
 "sprint 2":https://docs.google.com/presentation/d/1zzeEKqo8wUCrKnE1yZN2_pdwWxXRqolyFJPbGJpEZ4Q/present?token=AC4w5VhbxXa3ol_VDy29sxa8NpdexjocOg%3A1554674478311&includes_info_params=1&eisi=CL7uleD9vuECFUF5Nwodb-EAag#slide=id.p1
 * Deliverable 3 
-"sprint 3":https://drive.google.com/drive/folders/1YQxdLpoYm_g6EcFwpMWAAqtLIDVZAxWT
+"sprint 3":https://docs.google.com/document/d/1_wpoiVcV1Nf0UOljj1U49oDMOf93xPI10SiIpuX7tUM/edit
 * Deliverable 4 
 "sprint 4":https://docs.google.com/presentation/d/1TvU7X6DroQKwQtupTKh7VNQe15pGqfxKW-kvIlVRTm8/present?token=AC4w5Vh0yyUeGW8DXMUIWaIGfS1IZIVZUA%3A1554674647885&includes_info_params=1&eisi=CI7hg7H-vuECFQzjgQody4oJHQ#slide=id.p1
 
@@ -49,7 +49,7 @@
 ***
 
 * Deliverable 1 
-
+"sprint 1":https://drive.google.com/open?id=1VfRIIUng38jKNydEh6hgJ417a751p5KU
 * Deliverable 2 
 "sprint 2":https://drive.google.com/open?id=1VfRIIUng38jKNydEh6hgJ417a751p5KU
 * Deliverable 3 
