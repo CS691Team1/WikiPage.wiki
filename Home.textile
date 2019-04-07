@@ -8,6 +8,16 @@
 ***
 #     **Romit Zunjarrao **
  !http://webpage.pace.edu/kg72318n/Image/romit.png!
+#     **Bhushan Navgire**
+!http://webpage.pace.edu/kg72318n/Image/bhushan.png!
+#     **Kimaya Gado**
+!http://webpage.pace.edu/kg72318n/Image/kim.jpeg!
+#     **Kritin Kondru**
+!http://webpage.pace.edu/kg72318n/Image/kritin.jpeg!
+#     **Gowthami Mittameeda**
+!http://webpage.pace.edu/kg72318n/Image/gowthami.png!
+
+
 
 *Application Description:*
 
@@ -25,6 +35,7 @@
 
 * Deliverable 2 
 * Deliverable 3 
+
 * Deliverable 4 
 
 *Semester 2 deliverables*
