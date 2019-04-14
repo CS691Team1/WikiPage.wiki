@@ -1,15 +1,12 @@
-                                 *Enterprise Resource Planning*
-***
-
-                                    
+                                     *Enterprise Resource Planning.*
+                   
 
                          !http://webpage.pace.edu/kg72318n/Image/rsz_1erp-system(1).png!
 
-***
 
 
 
-                                          Welcome! to ERP Wiki page 
+                                          *Welcome! to ERP Wiki page*
 
 ***
 
@@ -21,7 +18,7 @@
 
 
 ***
-*Meet the Team *
+*Meet the Team*
 
 **Romit Zunjarrao **                                
  !http://webpage.pace.edu/kg72318n/Image/romit.png! 
