@@ -19,9 +19,9 @@
 
 
 
+***
  *Meet the team*
 
-***
 
  
  !http://webpage.pace.edu/kg72318n/Image/rsz_romit.png!** !http://webpage.pace.edu/kg72318n/Image/rsz_3rsz_11rsz_kim.jpg!** !http://webpage.pace.edu/kg72318n/Image/rsz_bhushan(1).png!**  !http://webpage.pace.edu/kg72318n/Image/rsz_kritin.jpg!** !http://webpage.pace.edu/kg72318n/Image/rsz_1rsz_gowthami.png!
@@ -34,10 +34,10 @@
 * Think about all the core processes needed to run a company: Human Resource, Inventory, Sales.
 * At its most basic level, ERP integrates these processes into a single system. But new ERP systems are anything but basic
 * Using the latest technologies, ERP systems facilitate the flow of real-time information across departments and ecosystems, so businesses can make data-driven decisions and manage performance – live
-
+***
 *Semester 1 deliverables:*
 
-***
+
 
 * Deliverable 1 
 "sprint 1":https://docs.google.com/presentation/d/1BPYixZUwT9BzWHh0-EGNucnu7VQjRwaQtMt2gur8pII/present?token=AC4w5VjeG3IQlmm5g0I3xZUXb5pqKp5E9w%3A1554675725514&includes_info_params=1&eisi=CPiQ8bKCv-ECFVRiNwodOP8CKA#slide=id.p1
@@ -49,9 +49,9 @@
 * Deliverable 4 
 "sprint 4":https://docs.google.com/presentation/d/1TvU7X6DroQKwQtupTKh7VNQe15pGqfxKW-kvIlVRTm8/present?token=AC4w5Vh0yyUeGW8DXMUIWaIGfS1IZIVZUA%3A1554674647885&includes_info_params=1&eisi=CI7hg7H-vuECFQzjgQody4oJHQ#slide=id.p1
 
+***
 *Semester 2 deliverables*
 
-***
 
 * Deliverable 1 
 "sprint 1":https://docs.google.com/presentation/d/14yzT-UWqJzNBUhQySWRTMUjXBzny47taF3VMrDPWaAg/present?token=AC4w5VjfO0mMWCMeW5y2u4tWi6ss4PPBlA%3A1554676034666&includes_info_params=1&eisi=CLC2psaDv-ECFQ3iNwodOW4OMg#slide=id.p2
