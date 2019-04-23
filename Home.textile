@@ -37,8 +37,6 @@
 ***
 *Semester 1 deliverables:*
 
-
-
 * Deliverable 1 
 "sprint 1":https://docs.google.com/presentation/d/1BPYixZUwT9BzWHh0-EGNucnu7VQjRwaQtMt2gur8pII/present?token=AC4w5VjeG3IQlmm5g0I3xZUXb5pqKp5E9w%3A1554675725514&includes_info_params=1&eisi=CPiQ8bKCv-ECFVRiNwodOP8CKA#slide=id.p1
 
