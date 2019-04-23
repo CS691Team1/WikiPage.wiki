@@ -34,7 +34,9 @@
 * Think about all the core processes needed to run a company: Human Resource, Inventory, Sales.
 * At its most basic level, ERP integrates these processes into a single system. But new ERP systems are anything but basic
 * Using the latest technologies, ERP systems facilitate the flow of real-time information across departments and ecosystems, so businesses can make data-driven decisions and manage performance – live
+
 ***
+
 *Semester 1 deliverables:*
 
 * Deliverable 1 
