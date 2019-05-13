@@ -68,7 +68,8 @@
 ***
 *Technologies/Tools*
 1. Bootstrap
-2. Jsp sevlets
+2. Jsp 
 3. HTML
 4. CSS
 5. Java
+6. Servlets
