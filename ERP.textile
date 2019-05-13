@@ -37,6 +37,10 @@
 "Idea Proposal":https://github.com/CS691Team1/WikiPage/wiki/Idea-Proposal
 
 ***
+*Technical Paper*
+"Technical Paper":
+
+***
 *Semester 1 deliverables:*
 
 * Deliverable 1 
