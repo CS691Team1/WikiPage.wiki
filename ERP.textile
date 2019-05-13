@@ -42,7 +42,7 @@
 
 ***
 *Technical Paper*
-"Technical Paper":
+"Technical Paper":https://docs.google.com/document/d/1_wpoiVcV1Nf0UOljj1U49oDMOf93xPI10SiIpuX7tUM/edit
 
 ***
 *Sprint Overview's*
