@@ -34,7 +34,7 @@
 
 ***
 *Idea Proposal*
-
+"Idea Proposal":https://github.com/CS691Team1/WikiPage/wiki/Idea-Proposal
 
 ***
 *Semester 1 deliverables:*
