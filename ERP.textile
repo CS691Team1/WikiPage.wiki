@@ -33,6 +33,10 @@
 * Using the latest technologies, ERP systems facilitate the flow of real-time information across departments and ecosystems, so businesses can make data-driven decisions and manage performance – live
 
 ***
+*Work Flow*
+!https://docs.google.com/document/d/1XADJUKm7D-yMhbLCA_syt4Y0WJOxH-IBkdw-JLgDzBc/edit!
+
+***
 *Idea Proposal*
 "Idea Proposal":https://github.com/CS691Team1/WikiPage/wiki/Idea-Proposal
 
