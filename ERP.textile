@@ -9,7 +9,7 @@
 
 
 ***
-
+*Meet the team*
 #   **Romit Zunjarrao** - cc63541n@pace.edu- Leader, Developer, Tester
 #     **Bhushan Navgire**  - bn98772n@pace.edu-   Manager, Developer, Tester
 #     **Kimaya Gado**  -  kg72318n@pace.edu-  Developer, Tester
@@ -17,9 +17,6 @@
 #     **Kritin Kondru**    - kk32504n@pace.edu - Product Owner, Developer, Tester
 
 
-
-
- *Meet the team*
 
 ***
 
