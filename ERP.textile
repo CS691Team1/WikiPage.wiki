@@ -60,3 +60,11 @@
 * Deliverable 3 
 "sprint 3":https://drive.google.com/open?id=1kvxLf4kSqfbXtblUu5b9BTTrdvybzns5
 * Deliverable 4
+
+***
+*Technologies/Tools*
+1. Bootstrap
+2. Jsp sevlets
+3. HTML
+4. CSS
+5. Java
