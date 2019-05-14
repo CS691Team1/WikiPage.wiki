@@ -25,7 +25,7 @@ Major features of the app are:
 ### 7.How is this app unique? Why do users need this app?
 This app is unique in the following ways:
 * It has all the modules that are required to run a business and the business owner doesn't need to hire an accountant or a warehouse manager instead he can just purchase the modules he requires and save money.
-* The app enables people to register and market themselves.
+* The app enables business owner to register users
 ### 8.What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
 * Sometimes the customer might need some extra features included.This might take up time in implementing it and again testing the modules to run efficiently.
 * User Testing will take up a lot of time since we need the flow as well as the operation of the application to be precise.
