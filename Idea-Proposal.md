@@ -18,6 +18,15 @@ The application that we have designed provides an implementation for Core ERP mo
 3) Sales 
 the above modules have been developed by analysing the TIER- IV market. they are very easy to understand with no unnecessary steps. behind the simple interface is a robust module implementation that will reduce the work of the Business owner by doing complex task for him. he will get to view the live business update at any point of time as this is a web app and also its responsive layout design, which means he can view it on the phone with mobile friendly design.
 ### 6.What are the major features of the app?
+Major features of the app are:
+1) Providing Business Analysis.
+2) Providing Business Owners with efficient modules.
+3)Enabling Job seekers to market themselves
 ### 7.How is this app unique? Why do users need this app?
+This app is unique in the following ways:
+1) It has all the modules that are required to run a business and the business owner doesn't need to hire an accountant or a warehouse manager instead he can just purchase the modules he requires and save money.
+2) The app enables people to register and market themselves.
 ### 8.What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
+1) Sometimes the customer might need something else included.This might take up time in implementing it and again testing the modules to run efficiently.
+2) User Testing will take up a lot of time since we need the flow as well as the operation of the application to be precise.
 ### 9.What similar apps exist on the market? (at least 5 apps with links and descriptions)
