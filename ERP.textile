@@ -54,7 +54,7 @@
 
 ***
 *User Manual*
-"User Manual":
+"User Manual":https://drive.google.com/drive/u/0/folders/1OeNpnKtTK5jOHdn_qR7V6mw28yjkbo5Z?ths=true
 
 ***
 *Semester 1 deliverables:*
