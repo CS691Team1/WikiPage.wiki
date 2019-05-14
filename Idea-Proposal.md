@@ -30,8 +30,8 @@ This app is unique in the following ways:
 1) Sometimes the customer might need something else included.This might take up time in implementing it and again testing the modules to run efficiently.
 2) User Testing will take up a lot of time since we need the flow as well as the operation of the application to be precise.
 ### 9.What similar apps exist on the market? (at least 5 apps with links and descriptions)
-1) ERPNext
-2) ODOO
-3) EPICOR
-4) ABAS
-5)  NETSUITE by Oracle
+*  ERPNext
+* ODOO
+* EPICOR
+* ABAS
+*  NETSUITE by Oracle
