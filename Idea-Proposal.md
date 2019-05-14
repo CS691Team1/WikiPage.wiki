@@ -16,12 +16,12 @@ The application that we have designed provides an implementation for Core ERP mo
 * Human Resource
 * Inventory 
 * Sales 
+
 the above modules have been developed by analyzing the TIER- IV market. they are very easy to understand with no unnecessary steps. behind the simple interface is a robust module implementation that will reduce the work of the Business owner by doing complex task for him. he will get to view the live business update at any point of time as this is a web app and also its responsive layout design, which means he can view it on the phone with mobile friendly design.
 ### 6.What are the major features of the app?
 Major features of the app are:
 * Providing Business Analysis.
 * Providing Business Owners with efficient modules.
-* Enabling Job seekers to market themselves
 ### 7.How is this app unique? Why do users need this app?
 This app is unique in the following ways:
 * It has all the modules that are required to run a business and the business owner doesn't need to hire an accountant or a warehouse manager instead he can just purchase the modules he requires and save money.
