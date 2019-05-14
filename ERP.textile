@@ -53,6 +53,10 @@
 "Test Cases":https://drive.google.com/file/d/1YXAFnFqX17SlQiRFIAyFreGr7R1Pnvuh/view
 
 ***
+*User Manual*
+"User Manual":
+
+***
 *Semester 1 deliverables:*
 
 * Deliverable 1 
