@@ -17,3 +17,7 @@ The application that we have designed provides an implementation for Core ERP mo
 2) Inventory 
 3) Sales 
 the above modules have been developed by analysing the TIER- IV market. they are very easy to understand with no unnecessary steps. behind the simple interface is a robust module implementation that will reduce the work of the Business owner by doing complex task for him. he will get to view the live business update at any point of time as this is a web app and also its responsive layout design, which means he can view it on the phone with mobile friendly design.
+### 6.What are the major features of the app?
+### 7.How is this app unique? Why do users need this app?
+### 8.What are the risks associated with the development of this app? Why wouldn’t it be delivered completely (scope), on time and on budget? Identify 3 to 5 risks that are relevant in your case.
+### 9.What similar apps exist on the market? (at least 5 apps with links and descriptions)
